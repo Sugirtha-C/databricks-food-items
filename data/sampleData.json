@@ -1,0 +1,16 @@
+[
+  {
+    "warehouse_id": 101,
+    "food_grains": [
+      { "food_grain_stock_id": 1, "food_grain_name": "Wheat",  "food_grain_qty": 1250.0, "food_grain_price": 32.5 },
+      { "food_grain_stock_id": 2, "food_grain_name": "Rice",   "food_grain_qty": 850.0,  "food_grain_price": 40.0 },
+      { "food_grain_stock_id": 3, "food_grain_name": "Barley", "food_grain_qty": 600.0,  "food_grain_price": 28.0 }
+    ]
+  },
+  {
+    "warehouse_id": 102,
+    "food_grains": [
+      { "food_grain_stock_id": 4, "food_grain_name": "Corn", "food_grain_qty": 3000.0, "food_grain_price": 25.0 }
+    ]
+  }
+]
